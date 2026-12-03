@@ -17,7 +17,6 @@ int findMiddleIndex(const vector<int>& nums) {
     }
     return -1;
 }
-
 int main() {
     int n;
     cin >> n;
