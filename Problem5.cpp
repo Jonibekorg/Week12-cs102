@@ -1,7 +1,6 @@
 #include <iostream>
 
 using namespace std;
-
 int numSpecial(const int mat[][100], int m, int n) {
     int rowSum[100] = {};
     int colSum[100] = {};
@@ -21,7 +20,6 @@ int numSpecial(const int mat[][100], int m, int n) {
     }
     return count;
 }
-
 int main() {
     int m, n;
     cin >> m >> n;
