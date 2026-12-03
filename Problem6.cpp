@@ -22,7 +22,6 @@ int getMaximumGenerated(int n) {
     }
     return best;
 }
-
 int main() {
     int n;
     cin >> n;
