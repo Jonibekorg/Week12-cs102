@@ -18,7 +18,6 @@ int countHillValley(const vector<int>& nums) {
     }
     return count;
 }
-
 int main() {
     int n;
     cin >> n;
